@@ -1,0 +1,318 @@
+﻿<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Notre Histoire — Maison Dorée</title>
+  <meta name="description" content="Depuis 1987, la Maison Dorée perpétue l'art de la boulangerie artisanale française. Découvrez l'histoire de notre maison.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+  <div class="announcement-bar" id="announcement-bar" role="banner" aria-label="Actualités Maison Dorée">
+    <div class="announcement-track" aria-hidden="true">
+      <span class="announcement-item">Ouvert aujourd'hui · 7h–20h</span>
+      <span class="announcement-sep" aria-hidden="true">·</span>
+      <span class="announcement-item">Croissants Grand Cru fraîchement sortis du four chaque matin</span>
+      <span class="announcement-sep" aria-hidden="true">·</span>
+      <span class="announcement-item">Commandez votre pièce montée sur mesure</span>
+      <span class="announcement-sep" aria-hidden="true">·</span>
+      <span class="announcement-item">Nouveau : Pain de seigle au sarrasin — disponible le week-end</span>
+      <span class="announcement-sep" aria-hidden="true">·</span>
+      <span class="announcement-item">Ouvert aujourd'hui · 7h–20h</span>
+      <span class="announcement-sep" aria-hidden="true">·</span>
+      <span class="announcement-item">Croissants Grand Cru fraîchement sortis du four chaque matin</span>
+      <span class="announcement-sep" aria-hidden="true">·</span>
+      <span class="announcement-item">Commandez votre pièce montée sur mesure</span>
+      <span class="announcement-sep" aria-hidden="true">·</span>
+      <span class="announcement-item">Nouveau : Pain de seigle au sarrasin — disponible le week-end</span>
+      <span class="announcement-sep" aria-hidden="true">·</span>
+    </div>
+    <button class="announcement-close" aria-label="Fermer la barre d'annonces">✕</button>
+  </div>
+
+  <a href="#main" class="skip-link">Aller au contenu principal</a>
+
+  <header class="scrolled" role="banner">
+    <a href="index.html" class="logo" aria-label="Maison Dorée, Accueil">
+      Maison Dorée
+      <span>Artisan Boulanger · depuis 1987</span>
+    </a>
+    <nav aria-label="Navigation principale">
+      <a href="index.html">Accueil</a>
+      <a href="produits.html">Produits</a>
+      <a href="histoire.html" class="active">Notre histoire</a>
+      <a href="engagements.html">Engagements</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <a href="produits.html" class="btn-header"><span>Découvrir nos produits</span></a>
+    <button class="burger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="mobile-nav">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <nav class="mobile-nav" id="mobile-nav" aria-label="Navigation mobile">
+    <button class="mobile-close" aria-label="Fermer le menu"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true"><line x1="1" y1="1" x2="17" y2="17" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><line x1="17" y1="1" x2="1" y2="17" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></button>
+    <a href="index.html">Accueil</a>
+    <a href="produits.html">Produits</a>
+    <a href="histoire.html">Notre histoire</a>
+    <a href="engagements.html">Engagements</a>
+    <a href="contact.html">Contact</a>
+    <div class="mobile-nav-footer">
+      <a href="tel:+33142781234" class="mobile-nav-phone">+33 1 42 78 12 34</a>
+      <span class="mobile-nav-address">24 rue de Bretagne · Paris 3e</span>
+      <span class="mobile-nav-hours">Lun–Sam 7h–20h · Dim 7h–14h</span>
+    </div>
+  </nav>
+
+  <main id="main">
+
+    <!-- HERO UNIFIÉ -->
+    <section class="page-hero" style="--hero-img:url('etalage.jpg')" aria-label="Notre histoire — Maison Dorée">
+      <div class="page-hero-overlay" aria-hidden="true"></div>
+      <nav class="page-hero-breadcrumb" aria-label="Fil d'Ariane">
+        <a href="index.html">Accueil</a>
+        <span class="bc-sep" aria-hidden="true">/</span>
+        <span class="bc-current">Notre histoire</span>
+      </nav>
+      <div class="page-hero-content">
+        <div class="section-label">Une maison, une passion</div>
+        <h1 class="page-hero-title">Notre<br><em>histoire</em></h1>
+      </div>
+      <div class="page-hero-scroll" aria-hidden="true">
+        <span class="page-hero-scroll-label">Défiler</span>
+        <span class="page-hero-scroll-line"></span>
+      </div>
+    </section>
+
+    <!-- INTRO — TEXTE + VIDÉO SCROLL EXPAND -->
+    <section class="hv-section" id="hv-section" aria-labelledby="histoire-intro-title">
+
+      <!-- Texte centré -->
+      <div class="hv-text" id="hv-text-block">
+        <div id="hv-stagger">
+
+          <div class="hv-item hv-from-top">
+            <div class="story-year-hv" aria-hidden="true">1987</div>
+          </div>
+
+          <div class="hv-item hv-from-bottom">
+            <div class="hv-label">Les origines</div>
+            <h2 class="hv-title" id="histoire-intro-title">La naissance<br>d'une <em>vocation</em></h2>
+          </div>
+
+          <div class="hv-item hv-blur">
+            <p class="hv-body">En 1987, Henri Marchand pose sa première pierre rue de Bretagne, dans le Marais parisien. Compagnon du devoir, formé dans les plus grandes maisons de France, il nourrit un rêve simple : créer le pain qu'il aurait voulu manger chaque matin. Son levain naturel, cultivé depuis ses années d'apprentissage à Lyon, constitue l'âme de la Maison.</p>
+          </div>
+
+          <div class="hv-item hv-blur">
+            <a href="produits.html" class="btn-primary hv-cta">
+              <span>Découvrir nos créations</span>
+              <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+
+          <div class="hv-item hv-blur">
+            <div class="hv-stats">
+              <div class="hv-stat">
+                <div class="hv-stat-number" data-counter data-target="35">35+</div>
+                <div class="hv-stat-label">Années de passion</div>
+              </div>
+              <div class="hv-stat-sep" aria-hidden="true"></div>
+              <div class="hv-stat">
+                <div class="hv-stat-number" data-counter data-target="12">12</div>
+                <div class="hv-stat-label">Boutiques</div>
+              </div>
+              <div class="hv-stat-sep" aria-hidden="true"></div>
+              <div class="hv-stat">
+                <div class="hv-stat-number" data-counter data-target="48">48</div>
+                <div class="hv-stat-label">Récompenses</div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Vidéo sticky — s'agrandit au scroll -->
+      <div class="hv-inset-wrap">
+        <div class="hv-inset" id="hv-inset">
+          <video autoplay muted loop playsinline
+            aria-label="Une maison fondée sur la passion, Maison Dorée depuis 1987"
+            style="width:100%;height:100%;object-fit:cover;display:block;">
+            <source src="unemaisonfond%C3%A9esurlapassion.mp4" type="video/mp4">
+          </video>
+          <div class="hv-video-overlay" aria-hidden="true"></div>
+        </div>
+      </div>
+      <!-- Espace scroll pour que l'animation se complète avant la fin de la section -->
+      <div class="hv-spacer" aria-hidden="true"></div>
+
+    </section>
+
+    <!-- TIMELINE -->
+    <section class="section-xl histoire-timeline-section" aria-labelledby="timeline-title">
+      <div class="section-center reveal" style="margin-bottom:20px;">
+        <div class="section-label" style="justify-content:center;">Nos grandes étapes</div>
+        <h2 class="section-title" id="timeline-title">Une histoire qui<br><em>s'écrit encore</em></h2>
+      </div>
+
+      <div class="timeline" role="list">
+
+        <div class="timeline-item reveal" role="listitem">
+          <div class="timeline-year">1987</div>
+          <div>
+            <h3 class="timeline-event-title">La première boutique</h3>
+            <p class="timeline-event-text">Ouverture de la boulangerie Maison Dorée au 24 rue de Bretagne, Paris 3e. Henri Marchand, seul avec un apprenti, produit 60 pains par jour. La queue s'étend jusqu'au bout de la rue dès la première semaine.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal" role="listitem">
+          <div class="timeline-year">1994</div>
+          <div>
+            <h3 class="timeline-event-title">Premier prix national</h3>
+            <p class="timeline-event-text">La Maison Dorée remporte le Grand Prix de la Baguette de Paris. Une reconnaissance nationale qui confirme la singularité du savoir-faire Marchand. La demande explose, imposant un deuxième fournil.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal" role="listitem">
+          <div class="timeline-year">2002</div>
+          <div>
+            <h3 class="timeline-event-title">La deuxième génération</h3>
+            <p class="timeline-event-text">Claire Marchand, fille d'Henri, rejoint la Maison après sept ans de formation en pâtisserie. Elle insuffle une nouvelle dynamique créative, en particulier dans les gammes de viennoiseries et de pâtisseries d'exception.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal" role="listitem">
+          <div class="timeline-year">2010</div>
+          <div>
+            <h3 class="timeline-event-title">Extension nationale</h3>
+            <p class="timeline-event-text">Ouverture de 5 nouvelles boutiques dans les grandes villes françaises, Lyon, Bordeaux, Marseille, Nantes, Strasbourg. Chaque adresse reproduit à l'identique les recettes et les méthodes originales de la rue de Bretagne.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal" role="listitem">
+          <div class="timeline-year">2019</div>
+          <div>
+            <h3 class="timeline-event-title">Engagement éco-responsable</h3>
+            <p class="timeline-event-text">La Maison Dorée devient la première boulangerie artisanale française certifiée Zéro Déchet. Emballages 100% recyclables, partenariats avec des agriculteurs en agriculture biologique, panneaux solaires sur chaque toiture.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal" role="listitem">
+          <div class="timeline-year">2025</div>
+          <div>
+            <h3 class="timeline-event-title">12 maisons, une seule âme</h3>
+            <p class="timeline-event-text">La Maison Dorée compte aujourd'hui 12 adresses en France et une équipe de 180 artisans. Le levain d'Henri Marchand, cultivé depuis 1987, est toujours présent dans chaque pain que nous fabriquons.</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- VALEURS -->
+    <section class="histoire-valeurs-section section-xl" aria-labelledby="valeurs-title">
+      <div class="reveal section-center" style="max-width:580px;margin:0 auto;">
+        <h2 class="section-title" id="valeurs-title">Les valeurs qui<br><em>nous animent</em></h2>
+      </div>
+
+      <div class="histoire-valeurs-list" role="list">
+
+        <div class="histoire-valeur-row reveal" role="listitem">
+          <span class="histoire-valeur-letter" aria-hidden="true">I</span>
+          <div>
+            <h3 class="histoire-valeur-title">L'intégrité</h3>
+            <p class="histoire-valeur-text">Aucun compromis sur la qualité. Jamais d'additifs, jamais de congélation, jamais de raccourcis. C'est notre promesse depuis le premier jour.</p>
+          </div>
+        </div>
+
+        <div class="histoire-valeur-row reveal reveal-delay-1" role="listitem">
+          <span class="histoire-valeur-letter" aria-hidden="true">T</span>
+          <div>
+            <h3 class="histoire-valeur-title">La transmission</h3>
+            <p class="histoire-valeur-text">Nos recettes se transmettent de maître à apprenti, de génération en génération. Nous formons chaque année de jeunes boulangers aux techniques traditionnelles.</p>
+          </div>
+        </div>
+
+        <div class="histoire-valeur-row reveal reveal-delay-2" role="listitem">
+          <span class="histoire-valeur-letter" aria-hidden="true">E</span>
+          <div>
+            <h3 class="histoire-valeur-title">L'exigence</h3>
+            <p class="histoire-valeur-text">Chaque produit quittant notre fournil doit être parfait. C'est l'exigence de la Maison, un standard que nous refusons de faire descendre, quelles que soient les circonstances.</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-section" aria-labelledby="cta-histoire-title">
+      <div class="cta-bg" aria-hidden="true"></div>
+      <div style="position:relative;z-index:1;">
+        <div class="section-label reveal" style="justify-content:center;">Rejoignez l'aventure</div>
+        <h2 class="section-title reveal" id="cta-histoire-title" style="color:var(--blanc);">Goûtez à<br><em style="color:var(--or-clair)">35 ans de passion</em></h2>
+        <p class="cta-text reveal reveal-delay-1">Chaque bouchée raconte une histoire. Venez la vivre dans l'une de nos boutiques.</p>
+        <div class="cta-buttons reveal reveal-delay-2">
+          <a href="produits.html" class="btn-primary"><span>Voir nos produits</span> <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+          <a href="contact.html" class="btn-secondary"><span>Nous trouver</span></a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer role="contentinfo">
+    <div class="footer-bar">
+      <div class="footer-brand">
+        <div class="footer-logo">Maison Dorée</div>
+        <span class="footer-logo-sub">Artisan boulanger · depuis 1987</span>
+      </div>
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <a href="index.html">Accueil</a>
+        <a href="produits.html">Produits</a>
+        <a href="histoire.html">Histoire</a>
+        <a href="engagements.html">Engagements</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="footer-social">
+        <a href="https://www.instagram.com/maisondoree.paris" class="social-link" aria-label="Suivez-nous sur Instagram" target="_blank" rel="noopener noreferrer">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="0.5" fill="currentColor"/></svg>
+        </a>
+        <a href="https://www.facebook.com/maisondoree.paris" class="social-link" aria-label="Suivez-nous sur Facebook" target="_blank" rel="noopener noreferrer">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+        </a>
+        <a href="https://www.pinterest.fr/maisondoree" class="social-link" aria-label="Suivez-nous sur Pinterest" target="_blank" rel="noopener noreferrer">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 2C6.48 2 2 6.48 2 12c0 4.24 2.65 7.86 6.39 9.29-.09-.78-.17-1.98.04-2.83.19-.77 1.28-5.43 1.28-5.43s-.33-.65-.33-1.62c0-1.52.88-2.65 1.97-2.65.93 0 1.38.7 1.38 1.54 0 .94-.6 2.34-.91 3.64-.26 1.09.54 1.97 1.6 1.97 1.92 0 3.4-2.02 3.4-4.95 0-2.58-1.86-4.39-4.51-4.39-3.07 0-4.87 2.3-4.87 4.68 0 .93.36 1.92.8 2.46.09.11.1.2.07.31-.08.33-.27 1.09-.3 1.24-.05.2-.16.24-.37.15-1.39-.65-2.26-2.68-2.26-4.32 0-3.51 2.55-6.74 7.36-6.74 3.86 0 6.86 2.75 6.86 6.42 0 3.83-2.41 6.91-5.76 6.91-1.12 0-2.18-.58-2.54-1.27l-.69 2.59c-.25.96-.93 2.16-1.39 2.89C12.1 22 12.05 22 12 22c-5.52 0-10-4.48-10-10S6.48 2 12 2z"/></svg>
+        </a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="footer-copy">© 2025 Maison Dorée. Tous droits réservés.</div>
+      <div class="footer-legal">
+        <a href="#">Mentions légales</a>
+        <a href="#">Politique de confidentialité</a>
+        <a href="#">CGV</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="mobile-cta-bar" id="mobile-cta-bar" aria-label="Contactez Maison Dorée">
+    <a href="tel:+33142781234" class="mobile-cta-call" aria-label="Appeler Maison Dorée">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.5 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.41 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 9.91a16 16 0 0 0 6.16 6.16l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+      <span>Appeler</span>
+    </a>
+    <a href="contact.html" class="mobile-cta-map" aria-label="Nous trouver">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+    </a>
+  </div>
+
+  <button class="back-to-top" id="back-to-top" aria-label="Retour en haut de page">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+  </button>
+
+  <script src="main.js"></script>
+</body>
+</html>
